@@ -1,10 +1,10 @@
 # StreamWave Viewer Engagement and Retention Analysis
 
-### Project Overview
+## Project Overview
 
 This project analyses viewer behaviour for StreamWave, a global streaming platform with 150M+ subscribers, using Excel pivot tables and dashboard insights. The goal was to understand which genres drive engagement and retention, and how subscription and churn patterns evolve over time.
 
-### Data Source
+## Data Source
 
 The primary dataset was provided directly by StreamWave for internal analysis and includes:
 - Viewer activity logs
@@ -12,17 +12,17 @@ The primary dataset was provided directly by StreamWave for internal analysis an
 - Subscription and cancellation trends
 - Completion and repeat‑viewing behaviour
 
-### Tools Used
+## Tools Used
 - Excel Pivot Tables
 - Excel Charts & Dashboard Elements
 
-### Dashboard Preview
+## Dashboard Preview
 A visual snapshot of the Excel dashboard used to analyse viewer engagement, genre performance, and churn trends.
 
 <img width="1092" height="420" alt="Screenshot 2026-03-23 001216" src="https://github.com/user-attachments/assets/acf18d04-956e-4116-9a0c-a8d03db531d5" />
 
 
-### Exploratory Data Analysis
+## Exploratory Data Analysis
 
 The dataset provided was already structured and analysis ready.
 The EDA focused on answering key analytical questions about user behaviour, engagement, and churn.
@@ -57,14 +57,14 @@ The EDA focused on answering key analytical questions about user behaviour, enga
 - Musical, Biography, and Horror show extremely low popularity and engagement
 - These genres may not justify high production budgets
 
-### Key Insights
+## Key Insights
 - Drama, Comedy, and Sci‑Fi are the strongest engagement and retention drivers
 - Documentary, Action, and Kids show moderate potential
 - Musical, Biography, and Horror have minimal engagement
 - 86% active users and a 59% completion rate indicate strong platform loyalty
 - Subscriber growth consistently outpaces cancellations
 
-### Recommendations
+## Recommendations
 Based on the analysis, the following strategic actions are recommended:
 - Increase investment in high‑engagement genres (Drama, Comedy, Sci‑Fi)
 - Improve recommendation algorithms to boost content discovery and personalise suggestions
